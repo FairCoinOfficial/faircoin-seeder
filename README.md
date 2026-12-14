@@ -86,3 +86,7 @@ Use `--testnet` to switch to testnet mode.
 4. When a wallet queries `seed1.fairco.in` (via DNS), the seeder returns
    IP addresses of healthy, high-uptime nodes.
 5. The wallet connects to those nodes and joins the FairCoin network.
+
+## License
+
+Released under the MIT License. See [COPYING](COPYING) for the full text and copyright notices.
